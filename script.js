@@ -28,3 +28,29 @@ filters.forEach((btn) =>
     });
   })
 );
+
+// Brilho seguindo o mouse nos cards e blocos interativos
+document.querySelectorAll(".card, .timeline-card, .skill-group, .contact-box").forEach((el) => {
+  el.addEventListener("mousemove", (e) => {
+    const rect = el.getBoundingClientRect();
+    el.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+    el.style.setProperty("--my", `${e.clientY - rect.top}px`);
+  });
+});
+
+// Entrada suave ao rolar
+const revealTargets = document.querySelectorAll(".card, .timeline-card, .skill-group, .contact-box");
+revealTargets.forEach((el) => el.classList.add("reveal"));
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.08 }
+);
+revealTargets.forEach((el) => observer.observe(el));
