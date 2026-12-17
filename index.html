@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Felipe Fernandes | Desenvolvedor de Software</title>
+  <meta name="description" content="Portfólio de Felipe Fernandes Cabral Mota — Desenvolvedor de Software (Java, Spring Boot, Python, SQL e React). Estudante de ADS na FIAP." />
+  <meta property="og:title" content="Felipe Fernandes | Desenvolvedor de Software" />
+  <meta property="og:description" content="Java • Spring Boot • Python • SQL • React — projetos, experiência e contato." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%2334d399'%3EFM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">felipe<span>.dev</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#contato" class="nav-cta">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <p class="status"><span class="dot"></span> Disponível para estágio</p>
+        <h1>Olá, eu sou <span class="accent">Felipe Fernandes</span>.</h1>
+        <p class="hero-role">Desenvolvedor de Software · Back-end &amp; Full Stack</p>
+        <p class="hero-text">
+          Estudante de Análise e Desenvolvimento de Sistemas na FIAP e Jovem Aprendiz de TI no
+          Banco BV. Construo APIs REST com <strong>Java e Spring Boot</strong>, serviços em
+          <strong>Python</strong>, bancos <strong>Oracle SQL</strong> e interfaces em <strong>React</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+          <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+        </div>
+        <ul class="hero-social">
+          <li><a href="https://github.com/Felipecmf" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/felipe-fernandes-126887266/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+            LinkedIn</a></li>
+          <li><a href="mailto:felipefcabral17@gmail.com" aria-label="E-mail">
+            <svg viewBox="0 0 24 24"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.3-.5L12 11.1 19.7 5H4.3ZM20 6.6l-7.38 5.85a1 1 0 0 1-1.24 0L4 6.6v11.9c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V6.6Z"/></svg>
+            E-mail</a></li>
+        </ul>
+      </div>
+      <div class="hero-code" aria-hidden="true">
+        <pre><code><span class="c-k">@RestController</span>
+<span class="c-k">public class</span> <span class="c-t">Felipe</span> {
+  <span class="c-k">String</span> foco = <span class="c-s">"Back-end"</span>;
+  <span class="c-k">String</span>[] stack = {
+    <span class="c-s">"Java"</span>, <span class="c-s">"Spring Boot"</span>,
+    <span class="c-s">"Python"</span>, <span class="c-s">"Oracle SQL"</span>,
+    <span class="c-s">"React"</span>, <span class="c-s">"Docker"</span>
+  };
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">01 · Sobre</span>
+          <h2>Quem sou eu</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Sou estudante de <strong>Análise e Desenvolvimento de Sistemas na FIAP</strong> e
+              <strong>Técnico em TI pelo SENAC</strong>. Hoje atuo como Jovem Aprendiz de Tecnologia
+              no <strong>Banco BV</strong>, em um time ágil (Scrum) responsável pela evolução e
+              sustentação de um portal corporativo.
+            </p>
+            <p>
+              Gosto principalmente de back-end: modelar o domínio, desenhar APIs REST bem
+              organizadas em camadas, cuidar das regras de negócio e da persistência em banco
+              relacional, e colocar tudo no ar com Docker. Também tenho experiência com
+              front-end em React e TypeScript e com Machine Learning em Python.
+            </p>
+            <p>
+              Estou em busca de um <strong>estágio em desenvolvimento de software</strong> onde eu
+              possa contribuir e evoluir tecnicamente.
+            </p>
+          </div>
+          <ul class="about-facts reveal">
+            <li><span class="fact-label">Localização</span><span>São Paulo · SP</span></li>
+            <li><span class="fact-label">Atualmente</span><span>Jovem Aprendiz de TI · Banco BV</span></li>
+            <li><span class="fact-label">Formação</span><span>ADS · FIAP (2026–2027)</span></li>
+            <li><span class="fact-label">Idiomas</span><span>Português (nativo) · Inglês</span></li>
+            <li><span class="fact-label">Objetivo</span><span>Estágio em Desenvolvimento</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIÊNCIA ============ -->
+    <section class="section section-alt" id="experiencia">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">02 · Experiência</span>
+          <h2>Experiência profissional</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">Dez/2025 — Atual</span>
+            </div>
+            <div class="timeline-body card">
+              <h3>Jovem Aprendiz em Tecnologia da Informação</h3>
+              <p class="timeline-org">Banco BV</p>
+              <ul class="bullets">
+                <li>Atuação em equipe ágil (Scrum) responsável pela gestão, evolução e sustentação de portal corporativo.</li>
+                <li>Apoio em processos de deploy e validação de aplicações em diferentes ambientes corporativos.</li>
+                <li>Suporte técnico e manutenção em componentes desenvolvidos em Spring Boot, conforme demandas do time.</li>
+                <li>Validação de endpoints, acompanhamento de integrações entre sistemas e análise/resolução de chamados técnicos.</li>
+              </ul>
+              <div class="tags">
+                <span>Spring Boot</span><span>Scrum</span><span>Deploy</span><span>APIs REST</span><span>Sustentação</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">03 · Projetos</span>
+          <h2>Projetos em destaque</h2>
+          <p class="section-sub">
+            Projetos práticos desenvolvidos na FIAP, com APIs publicadas em nuvem e front-ends integrados.
+          </p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrar projetos">
+          <button class="filter active" data-filter="all">Todos</button>
+          <button class="filter" data-filter="backend">Back-end</button>
+          <button class="filter" data-filter="frontend">Front-end</button>
+          <button class="filter" data-filter="ia">IA / Dados</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Junttô API -->
+          <article class="project card reveal featured" data-category="backend">
+            <div class="project-top">
+              <span class="project-badge">Repositório próprio</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Junttô — API Java</h3>
+            <p class="project-sub">Plataforma comunitária de serviços locais</p>
+            <p>
+              API RESTful que conecta vizinhos: quem precisa de ajuda publica um pedido, quem pode
+              ajudar se candidata e, no fim, os dois se avaliam. Back-end completo da solução,
+              consumido por um front-end em React.
+            </p>
+            <ul class="bullets">
+              <li>Arquitetura em camadas (Controller, DTO, Service, DAO, Model) com princípios de DDD e Bean Validation.</li>
+              <li>Persistência em Oracle via JDBC puro (PreparedStatement, constraints e sequences).</li>
+              <li>Regras de domínio, controle de permissões e tratamento global de erros com <code>@RestControllerAdvice</code>.</li>
+              <li>Dockerfile multi-stage e deploy no Render.</li>
+            </ul>
+            <div class="tags">
+              <span>Java 25</span><span>Spring Boot</span><span>Oracle</span><span>JDBC</span><span>Docker</span><span>DDD</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Felipecmf/Juntto_Java" target="_blank" rel="noopener">Código</a>
+              <a href="https://juntto-java.onrender.com/categorias" target="_blank" rel="noopener">API online</a>
+              <a href="https://youtu.be/rjgDZbgScEU" target="_blank" rel="noopener">Vídeo</a>
+            </div>
+          </article>
+
+          <!-- Junttô IA -->
+          <article class="project card reveal featured" data-category="ia backend">
+            <div class="project-top">
+              <span class="project-badge">Repositório próprio</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Junttô IA</h3>
+            <p class="project-sub">Recomendação e precificação inteligente</p>
+            <p>
+              API em Flask que serve modelos de Machine Learning para o app Junttô: recomenda as
+              oportunidades mais relevantes para cada usuário e sugere uma faixa de preço ao
+              publicar um pedido.
+            </p>
+            <ul class="bullets">
+              <li>K-Means + Random Forest para ranqueamento de oportunidades (ROC-AUC ≈ 0,83).</li>
+              <li>Regressão Ridge para sugestão de valor do serviço (R² ≈ 0,90).</li>
+              <li>Contrato JSON padronizado, integrado ao back-end Java e ao front-end React.</li>
+              <li>Testes automatizados e deploy no Render com Gunicorn.</li>
+            </ul>
+            <div class="tags">
+              <span>Python</span><span>Flask</span><span>scikit-learn</span><span>Pandas</span><span>Jupyter</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Felipecmf/Junnto_IA" target="_blank" rel="noopener">Código</a>
+              <a href="https://junnto-ia.onrender.com" target="_blank" rel="noopener">API online</a>
+            </div>
+          </article>
+
+          <!-- Urbanlink API -->
+          <article class="project card reveal featured" data-category="backend">
+            <div class="project-top">
+              <span class="project-badge">Repositório próprio</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Urbanlink — API REST</h3>
+            <p class="project-sub">Conversão de pontos em mobilidade urbana</p>
+            <p>
+              Módulo da plataforma SoulUp que converte pontos de ações sustentáveis em vouchers de
+              transporte público e calcula o impacto ambiental (CO₂ evitado).
+            </p>
+            <ul class="bullets">
+              <li>API Spring Boot com Oracle JDBC, aplicando herança e polimorfismo no domínio.</li>
+              <li>Regras antifraude: titularidade do voucher e limite diário de resgates.</li>
+              <li>Endpoints CRUD e de ciclo de vida de vouchers, consumidos por front-end React.</li>
+              <li>Containerização com Docker, testes unitários e deploy em nuvem.</li>
+            </ul>
+            <div class="tags">
+              <span>Java 25</span><span>Spring Boot</span><span>Oracle</span><span>Maven</span><span>Docker</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Felipecmf/Urbanlink_sboot" target="_blank" rel="noopener">Código</a>
+              <a href="https://urbanlink-sboot.onrender.com/usuarios" target="_blank" rel="noopener">API online</a>
+              <a href="https://urbanlinksboot.vercel.app" target="_blank" rel="noopener">Demo</a>
+            </div>
+          </article>
+
+          <!-- Junttô Front -->
+          <article class="project card reveal" data-category="frontend">
+            <div class="project-top">
+              <span class="project-badge badge-team">Projeto em equipe</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Junttô — Front-end</h3>
+            <p class="project-sub">Interface web da plataforma Junttô</p>
+            <p>
+              Aplicação React que consome a API Java e a API de IA, com cadastro, login,
+              publicação de pedidos, histórico, perfil e protótipos navegáveis dos fluxos da plataforma.
+            </p>
+            <div class="tags">
+              <span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>React Router</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/DevMode-Juntto/Front-End-Design-Engineering" target="_blank" rel="noopener">Código</a>
+              <a href="https://junttodevmode1.vercel.app" target="_blank" rel="noopener">Demo</a>
+              <a href="https://youtu.be/l4AhOikMkZ4" target="_blank" rel="noopener">Vídeo</a>
+            </div>
+          </article>
+
+          <!-- UrbanLink Front -->
+          <article class="project card reveal" data-category="frontend">
+            <div class="project-top">
+              <span class="project-badge badge-team">Projeto em equipe</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>UrbanLink — Front-end</h3>
+            <p class="project-sub">Mobilidade sustentável recompensada</p>
+            <p>
+              Site da proposta UrbanLink para a SoulUp: jornada do usuário, simulação de créditos,
+              timeline interativa, FAQ em accordion e formulário com validação em JavaScript.
+            </p>
+            <div class="tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>Responsivo</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/challenge2026-Andres/UrbanLink_Frontend" target="_blank" rel="noopener">Código</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="more reveal">
+          Veja todos os repositórios no
+          <a href="https://github.com/Felipecmf" target="_blank" rel="noopener">github.com/Felipecmf →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ HABILIDADES ============ -->
+    <section class="section section-alt" id="habilidades">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">04 · Habilidades</span>
+          <h2>Competências técnicas</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card card reveal">
+            <h3>Back-end</h3>
+            <div class="tags">
+              <span>Java (JSE/JEE)</span><span>Spring Boot</span><span>Python</span><span>Flask</span>
+              <span>APIs RESTful</span><span>JSON</span><span>Bean Validation</span>
+            </div>
+          </div>
+          <div class="skill-card card reveal">
+            <h3>Banco de dados &amp; Arquitetura</h3>
+            <div class="tags">
+              <span>Oracle Database</span><span>SQL</span><span>Modelagem Relacional</span>
+              <span>JDBC</span><span>DDD</span><span>Arquitetura em camadas</span>
+            </div>
+          </div>
+          <div class="skill-card card reveal">
+            <h3>Front-end</h3>
+            <div class="tags">
+              <span>React.js</span><span>TypeScript</span><span>JavaScript</span>
+              <span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Vite</span>
+            </div>
+          </div>
+          <div class="skill-card card reveal">
+            <h3>Infra, Deploy &amp; Práticas</h3>
+            <div class="tags">
+              <span>Git</span><span>GitHub</span><span>Docker</span><span>Deploy em nuvem</span>
+              <span>Scrum</span><span>Gestão de ambientes</span><span>Sustentação</span>
+            </div>
+          </div>
+          <div class="skill-card card reveal">
+            <h3>Dados &amp; IA</h3>
+            <div class="tags">
+              <span>scikit-learn</span><span>Pandas</span><span>Jupyter</span>
+              <span>Classificação</span><span>Regressão</span><span>Clustering</span>
+            </div>
+          </div>
+          <div class="skill-card card reveal">
+            <h3>Idiomas</h3>
+            <div class="tags">
+              <span>Português — nativo</span><span>Inglês</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMAÇÃO ============ -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">05 · Formação</span>
+          <h2>Formação acadêmica</h2>
+        </div>
+        <div class="edu-grid">
+          <article class="card edu reveal">
+            <span class="timeline-date">Jan/2026 — Dez/2027 (previsto)</span>
+            <h3>Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
+            <p class="timeline-org">FIAP · Híbrido</p>
+            <p>Ênfase em Engenharia de Software, DDD com Java, Banco de Dados Relacional (Oracle SQL) e Integração de APIs.</p>
+          </article>
+          <article class="card edu reveal">
+            <span class="timeline-date">Concluído em Dez/2025</span>
+            <h3>Ensino Médio Técnico em Tecnologia da Informação</h3>
+            <p class="timeline-org">SENAC Nações Unidas</p>
+            <p>Base em programação, redes, banco de dados e desenvolvimento web.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section section-alt" id="contato">
+      <div class="container contact reveal">
+        <span class="section-tag">06 · Contato</span>
+        <h2>Vamos conversar?</h2>
+        <p class="section-sub">
+          Estou aberto a oportunidades de estágio em desenvolvimento de software.
+          Fique à vontade para me chamar por qualquer um dos canais abaixo.
+        </p>
+        <div class="contact-grid">
+          <a class="contact-item card" href="mailto:felipefcabral17@gmail.com">
+            <span class="fact-label">E-mail</span>
+            <span>felipefcabral17@gmail.com</span>
+          </a>
+          <a class="contact-item card" href="https://wa.me/5511988519415" target="_blank" rel="noopener">
+            <span class="fact-label">WhatsApp</span>
+            <span>(11) 98851-9415</span>
+          </a>
+          <a class="contact-item card" href="https://www.linkedin.com/in/felipe-fernandes-126887266/" target="_blank" rel="noopener">
+            <span class="fact-label">LinkedIn</span>
+            <span>Felipe Fernandes</span>
+          </a>
+          <a class="contact-item card" href="https://github.com/Felipecmf" target="_blank" rel="noopener">
+            <span class="fact-label">GitHub</span>
+            <span>@Felipecmf</span>
+          </a>
+        </div>
+        <a href="mailto:felipefcabral17@gmail.com" class="btn btn-primary btn-lg">Enviar e-mail</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Felipe Fernandes Cabral Mota</p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
