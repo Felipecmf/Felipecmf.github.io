@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Felipe Fernandes Cabral Mota — Currículo</title>
+<style>
+  @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #1f2933; font-size: 10.4pt; line-height: 1.38; }
+  a { color: #1d4ed8; text-decoration: none; }
+  h1 { font-size: 22pt; letter-spacing: 0.01em; color: #111827; font-weight: 800; }
+  .role { color: #1d4ed8; font-weight: 700; font-size: 11pt; margin-top: 4px; }
+  .contact { color: #4b5563; font-size: 9.6pt; margin-top: 5px; padding-bottom: 8px; border-bottom: 2.5px solid #111827; }
+  .contact .sep { color: #9ca3af; margin: 0 5px; }
+  h2 { font-size: 11.5pt; letter-spacing: 0.06em; color: #111827; text-transform: uppercase; margin-top: 14px; padding-bottom: 3px; border-bottom: 1px solid #cbd5e1; }
+  p { margin-top: 6px; }
+  .item { margin-top: 8px; break-inside: avoid; }
+  .item-head { display: flex; justify-content: space-between; gap: 12px; font-weight: 700; color: #111827; }
+  .item-head .blue { color: #1d4ed8; }
+  .item-head .date { color: #374151; white-space: nowrap; font-size: 9.8pt; }
+  .sub { color: #4b5563; font-size: 9.8pt; margin-top: 1px; }
+  ul { margin: 4px 0 0 18px; }
+  li { margin-top: 2px; }
+  code { font-family: Consolas, monospace; font-size: 9.6pt; }
+  .skills p { margin-top: 5px; }
+</style>
+</head>
+<body>
+  <h1>FELIPE FERNANDES CABRAL MOTA</h1>
+  <div class="role">Estágio em Tecnologia da Informação / Desenvolvimento de Software | Java • Spring Boot • Python • SQL • React</div>
+  <div class="contact">
+    São Paulo - SP<span class="sep">|</span>(11) 98851-9415<span class="sep">|</span><a href="mailto:felipefcabral17@gmail.com">felipefcabral17@gmail.com</a><span class="sep">|</span>GitHub: <a href="https://github.com/Felipecmf">github.com/Felipecmf</a><br />
+    LinkedIn: <a href="https://www.linkedin.com/in/felipe-fernandes-126887266/">linkedin.com/in/felipe-fernandes-126887266</a><span class="sep">|</span>Portfólio: <a href="https://felipecmf.github.io">felipecmf.github.io</a>
+  </div>
+
+  <h2>Resumo Profissional</h2>
+  <p>Estudante de Análise e Desenvolvimento de Sistemas na FIAP e Técnico em TI pelo SENAC, com experiência corporativa em Tecnologia da Informação no Banco BV. Vivência prática em ambientes ágeis (Scrum), sustentação de portal corporativo, processos de deploy entre ambientes e desenvolvimento de aplicações com Java, Spring Boot, Python, APIs REST, bancos de dados relacionais (Oracle SQL) e interfaces web com React e TypeScript.</p>
+
+  <h2>Experiência Profissional</h2>
+  <div class="item">
+    <div class="item-head"><span>Banco BV — <span class="blue">Jovem Aprendiz em Tecnologia da Informação</span></span><span class="date">Dez/2025 – Atual</span></div>
+    <ul>
+      <li>Atuação em equipe ágil (Scrum) responsável pela gestão, evolução e sustentação de portal corporativo.</li>
+      <li>Apoio em processos de deploy e validação de aplicações em diferentes ambientes corporativos.</li>
+      <li>Suporte técnico e manutenção em componentes desenvolvidos em Spring Boot, conforme demandas do time.</li>
+      <li>Validação de endpoints, acompanhamento de integrações entre sistemas e análise/resolução de chamados técnicos.</li>
+    </ul>
+  </div>
+
+  <h2>Projetos Acadêmicos e Práticos</h2>
+  <div class="item">
+    <div class="item-head"><span>Junttô — Plataforma Comunitária de Serviços Locais (Java 25, Spring Boot, Oracle &amp; Docker)</span><span class="date">2026</span></div>
+    <div class="sub">Aplicação para conexão entre solicitantes e prestadores de serviços locais, integrada a front-end React<br />Repositório: <a href="https://github.com/Felipecmf/Juntto_Java">github.com/Felipecmf/Juntto_Java</a></div>
+    <ul>
+      <li>Desenvolvimento de API RESTful em arquitetura em camadas (Controller, DTO, Service, DAO e Model) aplicando princípios de Domain-Driven Design (DDD), inversão de dependência e Bean Validation.</li>
+      <li>Persistência relacional em Oracle Database via JDBC (<code>PreparedStatement</code>, constraints e sequences), cobrindo cadastro de usuários, publicações (Ajuda/Oferta), candidaturas, notificações e avaliações.</li>
+      <li>Implementação de regras de domínio, controle de permissões, tratamento global de exceções (<code>@RestControllerAdvice</code>) e empacotamento via Dockerfile multi-stage para deploy em nuvem.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>Junttô IA — Serviço de Recomendação e Precificação Inteligente (Python &amp; Flask)</span><span class="date">2026</span></div>
+    <div class="sub">Repositório: <a href="https://github.com/Felipecmf/Junnto_IA">github.com/Felipecmf/Junnto_IA</a></div>
+    <ul>
+      <li>Construção de API REST em Flask integrada ao ecossistema do app (front-end React e back-end Java) com contrato JSON padronizado e arquitetura desacoplada para resiliência a falhas.</li>
+      <li>Implementação de pipeline de Machine Learning (K-Means + Random Forest com ROC-AUC ~0,83; regressão Ridge com R² ~0,90) para ranqueamento de oportunidades e sugestão de faixa de preço, com testes automatizados.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>Urbanlink — Sistema de Conversão de Pontos em Mobilidade (Java 25, Spring Boot &amp; Oracle)</span><span class="date">2026</span></div>
+    <div class="sub">Repositório: <a href="https://github.com/Felipecmf/Urbanlink_sboot">github.com/Felipecmf/Urbanlink_sboot</a></div>
+    <ul>
+      <li>Desenvolvimento de API RESTful em Spring Boot com Oracle JDBC para conversão de pontos sustentáveis em vouchers de transporte público, aplicando herança, polimorfismo e regras antifraude (titularidade e limite diário).</li>
+      <li>Containerização com Docker e deploy em nuvem, expondo endpoints CRUD e de ciclo de vida de vouchers consumidos por aplicação web em React.</li>
+    </ul>
+  </div>
+
+  <h2>Formação Acadêmica</h2>
+  <div class="item">
+    <div class="item-head"><span>FIAP — Tecnologia em Análise e Desenvolvimento de Sistemas</span><span class="date">Jan/2026 – Dez/2027 (Previsto)</span></div>
+    <div class="sub">Modalidade híbrida • Ênfase em Engenharia de Software, DDD com Java, Banco de Dados Relacional (Oracle SQL) e Integração de APIs.</div>
+  </div>
+  <div class="item">
+    <div class="item-head"><span>SENAC Nações Unidas — Ensino Médio Técnico em Tecnologia da Informação</span><span class="date">Concluído em Dez/2025</span></div>
+  </div>
+
+  <h2>Competências Técnicas</h2>
+  <div class="skills">
+    <p><strong>Linguagens e Frameworks:</strong> Java (JSE/JEE), Spring Boot, Python, Flask, JavaScript, TypeScript, React.js, HTML5, CSS3.</p>
+    <p><strong>Banco de Dados e Arquitetura:</strong> Oracle Database, SQL, Modelagem Relacional, JDBC, APIs RESTful, JSON, Domain-Driven Design (DDD).</p>
+    <p><strong>Infraestrutura, Deploy e Práticas:</strong> Git, GitHub, Docker, Deploy em Nuvem, Metodologia Ágil Scrum, Gestão de Ambientes e Sustentação de Sistemas.</p>
+  </div>
+
+  <h2>Idiomas</h2>
+  <p><strong>Português:</strong> Nativo &nbsp;•&nbsp; <strong>Inglês:</strong> Intermediário/Avançado</p>
+</body>
+</html>
